@@ -109,3 +109,4 @@ metadata:
 
 **2026-11-30 저녁 (1201 준비 완료분):** 범용 파이프라인(w4_core/build_cp_w4/run_w4_batch/make_w4_grid/export_fbx_w4 + Unity W4Pipeline) 완성, 12개+예비3 적용·영상, 노션 1201 초안 업로드(검토 전 callout). 핵심 결과: 놓는 순간 손·공 차이 0 전부, 경고 없음 3/12, 실패 유형 4개(놓는 시점 오버핸드 / 회전 180° 초과 / 구간 검출 / 과장량 편차). 대안 '손목 수평 속도 피크'가 오버핸드 개선. 상세 PROGRESS.md 2026-11-30 저녁.
 - **2026-11-30 22시 세션 저장 — 다음 진입점:** 제이드 할 일 대기 = ① 노션 1201 초안 읽기 ② 12개 확정(11번 c9cb479d=떨어뜨려 차기, 넣을지 판단) ③ 눈 체크(`~/Desktop/xr_research_1201_videos/동작별/`) ④ Drive 업로드(183MB) → 링크 받아 노션 자료 callout에 추가 ⑤ 초안 callout 삭제. 12개 바꾸면 `scripts/run_w4_batch.sh <slug...>` → export_fbx_w4 → Unity `-executeMethod W4Pipeline.RunOnly`(Captures/W4_ONLY.txt) → encode_unity_w4.sh → make_w4_grid.py. 미팅 2026-12-01 10:45 대면. 미팅 후 = 논의 1~3 반영(수평속도 놓기, 동작별 gain 자동+회전 175° 상한, 준비 구간 상한) 후 12개 재실행.
+- **2026-12-03:** 1201 미팅이 12/3(수) 14:00 온라인(Meet)으로 연기됨 → 노션 페이지 제목·날짜 "1203 정기 미팅"으로 변경. 제이드 발표 메모 `wk4/TALK_1201.md`. Drive 업로드는 미팅 후로 미룸.

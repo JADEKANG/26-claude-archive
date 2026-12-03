@@ -44,7 +44,7 @@
 - [project_claude_account_migration.md](project_claude_account_migration.md) - JADEKANG 개인 계정+새 노트북(eugenesmac) 이전 — 2026-09-09 사실상 완료(jtech Gmail전환·백업자동화·퀴즈앱재배포·캘린더재설정 등), 남은 건 yjk repo 정리 정도
 - [project_last_semester_course_choice.md](project_last_semester_course_choice.md) - 마지막 학기 수강 결정 — XAI 대신 DL&CV 선택(XR/HCI 방향과 직결), XAI는 mech interp로 독학 예정
 - [project_c_programming_study.md](project_c_programming_study.md) - C 프로그래밍 수업 결석분 노션 자료 독학 복습 — bit/byte/hex 등 개념 단계 완료, Practice 실습은 아직
-- [project_xr_research.md](project_xr_research.md) - 제이드 XR 연구(ISMAR, 물리규칙×애니 과장 Plausibility) — 1203(수 14:00, 1201서 연기) 준비 완료: 범용 파이프라인+12개 적용 영상·노션 초안(4289bc7d…). 제이드 검토·12개 확정·Drive 업로드 대기. 재개 시 PROGRESS.md 먼저
+- [project_xr_research.md](project_xr_research.md) - 제이드 XR 연구(ISMAR, 물리규칙×애니 과장 Plausibility) — 1203(수 14:00) 미팅 준비 완료(노션 1203 페이지 재배치·Drive 업로드). 다음=미팅 티로 결정 반영 → 개인 페이지 42b9bc7d…(진행 순서) 기준 동작풀 재정비부터. 재개 시 PROGRESS.md 먼저
 
 ## Legacy EO (구메모리, project_american_dream_ip.md 등 최신 세트로 계승됐을 수 있음)
 - [user_company.md](user_company.md) — 유저는 EO(이오스튜디오) 소속 미디어 스타트업

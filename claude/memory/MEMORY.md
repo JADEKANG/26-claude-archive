@@ -44,7 +44,7 @@
 - [project_claude_account_migration.md](project_claude_account_migration.md) - JADEKANG 개인 계정+새 노트북(eugenesmac) 이전 — 2026-09-09 사실상 완료(jtech Gmail전환·백업자동화·퀴즈앱재배포·캘린더재설정 등), 남은 건 yjk repo 정리 정도
 - [project_last_semester_course_choice.md](project_last_semester_course_choice.md) - 마지막 학기 수강 결정 — XAI 대신 DL&CV 선택(XR/HCI 방향과 직결), XAI는 mech interp로 독학 예정
 - [project_c_programming_study.md](project_c_programming_study.md) - C 프로그래밍 수업 결석분 노션 자료 독학 복습 — bit/byte/hex 등 개념 단계 완료, Practice 실습은 아직
-- [project_xr_research.md](project_xr_research.md) - 제이드 XR 연구(ISMAR, 물리규칙×애니 과장 Plausibility) — 1203 피드백 반영 완료(살림6·조정3·교체3, 동작별 조정 표 허용) → 1208(화 10:45) 준비: 12개 1차 완성+조정표+공식 정리, 그다음 Unity VR 실험 앱. 재개 시 PROGRESS.md 먼저
+- [project_xr_research.md](project_xr_research.md) - 제이드 XR 연구(ISMAR, 물리규칙×애니 과장 Plausibility) — 1208 미팅 자료 완성(공식화·실험 앱 1차 골격 Unity 자동테스트 통과·동작 실험 영상). 다음 = 1208 피드백 반영 → 실험앱 결정항목 → OpenXR 연결. 재개 시 PROGRESS.md 먼저
 
 ## Legacy EO (구메모리, project_american_dream_ip.md 등 최신 세트로 계승됐을 수 있음)
 - [user_company.md](user_company.md) — 유저는 EO(이오스튜디오) 소속 미디어 스타트업

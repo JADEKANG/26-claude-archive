@@ -120,3 +120,5 @@ metadata:
 - PADFIX·수평 놓기 규칙 제이드 확인 → 기본값. 5번 goalkeeper_pass 공 궤적은 "낮게 날다 착지"로 후순위 수정.
 - Mixamo 추가 검색 결과 던지기 사실상 소진(신규 Casting Spell 1개뿐, 부적합 가능성). 2·3·4는 ROM 기준 gain 조정으로 살리는 방향.
 - Unity 실험 앱 1차 골격 완성: XRFilterCompare/Assets/Experiment/, 씬 Experiment_Main, 자동 테스트 통과. 다음 = 제이드와 결정 항목(캐릭터 방향·거리·만화 규칙·누락 처리) → OpenXR 연결.
+- 12/8 미팅 전 노션 1208 최종화(캡처·실험 영상 5개·결론, 초안 제거). 만화 규칙 연출은 교수님께 질문. 미결: 캐릭터 방향·거리/눈높이·누락 트리거 처리. 다음 = 1208 피드백 반영 → OpenXR 연결.
+- Unity 운영 팁: 에디터 열린 상태에서 Captures/EXP_TRIGGER.txt에 "autopilot"/"build" 쓰면 원격 실행. 강제 종료 시 다음 실행에 "Scene Backup" 창이 떠서 멈춤(Keep Backups). 스크린샷(screencapture)은 Ghostty 화면녹화 권한 창을 띄우므로 쓰지 말 것.

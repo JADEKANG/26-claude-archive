@@ -10,6 +10,7 @@
 - [reference_fcpxml_caption_extraction.md](reference_fcpxml_caption_extraction.md) - 파이널컷 .fcpxmld Captions 롤을 절대 TC와 함께 파싱하는 법 (중첩 offset 계산, 롤 구분)
 - [reference_jtech_routine.md](reference_jtech_routine.md) - jtech 테크뉴스 매일 09시 슬랙 채널 자동발송 — 2026-07-02부터 로컬 launchd 방식(클라우드 루틴 폐기), 로그 ~/.claude/jtech/jtech.log
 - [reference_english_quiz_app.md](reference_english_quiz_app.md) - 점심 영어 학습 아티팩트 앱(Tyler 단어장 퀴즈/플래시카드) + 위치·재배포법 + 노션캘린더 평일 1PM 알림
+- [reference_notion_site_public_fetch.md](reference_notion_site_public_fetch.md) - 공개 notion.site 페이지(FPP 강의자료) 읽는 법 — MCP/WebFetch 실패, loadPageChunk+curl 스크립트
 - [reference_xai_mechinterp_resources.md](reference_xai_mechinterp_resources.md) - XAI/mechanistic interpretability 독학 자료 — transformer-circuits.pub 읽는 순서(Scaling Monosemanticity→Biology of LLM→Toy Models) + 병행 코스
 
 ## Feedback
@@ -44,6 +45,7 @@
 - [project_claude_account_migration.md](project_claude_account_migration.md) - JADEKANG 개인 계정+새 노트북(eugenesmac) 이전 — 2026-09-09 사실상 완료(jtech Gmail전환·백업자동화·퀴즈앱재배포·캘린더재설정 등), 남은 건 yjk repo 정리 정도
 - [project_last_semester_course_choice.md](project_last_semester_course_choice.md) - 마지막 학기 수강 결정 — XAI 대신 DL&CV 선택(XR/HCI 방향과 직결), XAI는 mech interp로 독학 예정
 - [project_c_programming_study.md](project_c_programming_study.md) - C 프로그래밍 수업 결석분 노션 자료 독학 복습 — bit/byte/hex 등 개념 단계 완료, Practice 실습은 아직
+- [project_fpp_final_practices.md](project_fpp_final_practices.md) - FPP 기말 대비 Week08~13 실습 컴파일 점검 — 에러 3건 노션 정리 완료, 수정은 제이드가 직접 (2026-12-09)
 - [project_xr_research.md](project_xr_research.md) - 제이드 XR 연구(ISMAR, 물리규칙×애니 과장 Plausibility) — 1208 미팅 자료 완성(공식화·실험 앱 1차 골격 Unity 자동테스트 통과·동작 실험 영상). 다음 = 1208 피드백 반영 → 실험앱 결정항목 → OpenXR 연결. 재개 시 PROGRESS.md 먼저
 
 ## Legacy EO (구메모리, project_american_dream_ip.md 등 최신 세트로 계승됐을 수 있음)

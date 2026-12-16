@@ -95,7 +95,9 @@ function faultsOfInput({ code, hosts, location, connector }) {
   return faults;
 }
 async function loadFirst(v) {
+  v.runtime.answer = v.input.answer;
   const loaded = await v.load("");
+  v.report.loadAsks = v.runtime.loadCalls.has("ask");
   v.state = v.input.state ?? loaded;
   if (v.runtime.gate)
     v.report.loadTools = [...v.runtime.gate.calledInLoad].sort();
@@ -161,4 +163,11 @@ function addPicturesAfterTaps(v) {
     v.addPicture(after.styled, after.size, "light", { later: true });
     v.report.laterWords.push({ family, label: after.label.trim(), rows: wordsOn(after.m) });
   }
+  for (const size of v.lockScreen) {
+    const after = shown[size.family];
+    if (after)
+      v.addPicture(after.styled, after.size ?? size, "light", { later: true });
+  }
+  if (shown.control)
+    v.report.laterWords.push({ family: "control", label: shown.control.label, rows: shown.control.rows });
 }

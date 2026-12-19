@@ -106,5 +106,9 @@
       "source": "anthropic-example",
       "updatedAt": "2026-12-17T23:00:27.633395Z"
     }
+  ],
+  "pendingClaims": [
+    "19368:Sat Dec 19 00:00:23 2026/android-widget-builder",
+    "19368:Sat Dec 19 00:00:23 2026/iphone-widget-builder"
   ]
 }

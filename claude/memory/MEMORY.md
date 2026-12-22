@@ -46,7 +46,7 @@
 - [project_last_semester_course_choice.md](project_last_semester_course_choice.md) - 마지막 학기 수강 결정 — XAI 대신 DL&CV 선택(XR/HCI 방향과 직결), XAI는 mech interp로 독학 예정
 - [project_c_programming_study.md](project_c_programming_study.md) - C 프로그래밍 수업 결석분 노션 자료 독학 복습 — bit/byte/hex 등 개념 단계 완료, Practice 실습은 아직
 - [project_fpp_final_practices.md](project_fpp_final_practices.md) - FPP 기말 대비 Week08~13 실습 컴파일 점검 — 에러 3건 노션 정리 완료, 수정은 제이드가 직접 (2026-12-09)
-- [project_xr_research.md](project_xr_research.md) - 제이드 XR 연구(ISMAR, 물리규칙×애니 과장 Plausibility) — 1208 미팅 자료 완성(공식화·실험 앱 1차 골격 Unity 자동테스트 통과·동작 실험 영상). 다음 = 1208 피드백 반영 → 실험앱 결정항목 → OpenXR 연결. 재개 시 PROGRESS.md 먼저
+- [project_xr_research.md](project_xr_research.md) - 제이드 XR 연구(ISMAR, 물리규칙×애니 과장 Plausibility) — 1208 결정=Unity 가상 방 직접 제작(이머시브 홀 기준)+아바타 구매·스킨 후 동작 검토, 패스스루는 파일럿 후 결정. 1223 미팅 준비(노션 1223 초안·일정 역산안). 재개 시 PROGRESS.md 먼저
 
 ## Legacy EO (구메모리, project_american_dream_ip.md 등 최신 세트로 계승됐을 수 있음)
 - [user_company.md](user_company.md) — 유저는 EO(이오스튜디오) 소속 미디어 스타트업
